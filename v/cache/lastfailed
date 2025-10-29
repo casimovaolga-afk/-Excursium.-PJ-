@@ -1,0 +1,4 @@
+{
+  "tests/test_login.py": true,
+  "tests/test_navigation.py": true
+}
